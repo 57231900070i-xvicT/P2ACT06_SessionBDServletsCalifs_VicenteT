@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/conexion/ConexionMySQL.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/FiltroAlumno.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/FiltroCache.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/FiltroDocente.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/FiltroJSP.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Alumnos.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Calificaciones.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_ConsultaCalificaciones.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Index.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Login.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Logout.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Materias.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Registro.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_RegistroAlumno.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_Verificar.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_VerificarDocente.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/control/Servlet_VerificarAlumno.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/doa/DAOCalificacion.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/doa/DAOMateria.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/doa/DAOUsuario.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/modelo/Alumno.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/modelo/Calificacion.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/util/CodigoUtil.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/util/EmailUtil.java</file>
+            <file>file:/C:/NEATBEANS/P2ACT06_SessionBDServletsCalifs_VicenteT/src/java/util/PasswordUtil.java</file>
+        </group>
+    </open-files>
+</project-private>

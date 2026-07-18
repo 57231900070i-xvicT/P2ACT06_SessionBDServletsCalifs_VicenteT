@@ -1,0 +1,302 @@
+/* =========================================================
+   Sistema de Calificaciones - Tema formal / institucional
+   ========================================================= */
+:root{
+    --color-primary: #1F3A5F;
+    --color-primary-dark: #142A47;
+    --color-primary-light: #EAF0F6;
+    --color-secondary: #4A6C8C;
+    --color-bg: #F2F4F7;
+    --color-surface: #FFFFFF;
+    --color-border: #D9DFE5;
+    --color-text: #1F2A37;
+    --color-text-muted: #5B6675;
+    --color-success: #1E7145;
+    --color-success-bg: #E6F4EC;
+    --color-danger: #A32A2A;
+    --color-danger-bg: #FBEAEA;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+    background: var(--color-bg);
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color: var(--color-text);
+    margin: 0;
+    padding-bottom: 40px;
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+/* ===== Barra superior institucional ===== */
+.navbar-formal{
+    background: var(--color-primary);
+    padding: 14px 0;
+    box-shadow: 0 2px 8px rgba(20, 42, 71, .25);
+}
+
+.navbar-formal .navbar-brand{
+    color: #FFFFFF !important;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.navbar-formal .texto-sesion{
+    color: #DCE6F0;
+}
+
+.navbar-formal .nav-link{
+    color: #E7EEF5 !important;
+    font-weight: 500;
+    padding: 6px 12px !important;
+    border-radius: 6px;
+}
+
+.navbar-formal .nav-link:hover{
+    background: rgba(255,255,255,.12);
+    color: #FFFFFF !important;
+}
+
+/* ===== Botones institucionales ===== */
+.btn-primary-formal{
+    background: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    color: #FFFFFF;
+    font-weight: 600;
+}
+.btn-primary-formal:hover{
+    background: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+    color: #FFFFFF;
+}
+
+.btn-outline-formal{
+    background: #FFFFFF;
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    font-weight: 600;
+}
+.btn-outline-formal:hover{
+    background: var(--color-primary-light);
+    color: var(--color-primary-dark);
+}
+
+.text-primary-formal{ color: var(--color-primary) !important; }
+
+/* ===== Pantalla de bienvenida ===== */
+#bienvenida{
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+}
+
+#bienvenida .icono-feature{
+    background: var(--color-primary-light);
+    border-radius: 8px;
+}
+
+/* ===== Tarjetas de formulario ===== */
+.card-formal{
+    max-width: 480px;
+    margin: 60px auto;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(31, 58, 95, .08);
+}
+
+.card-formal .card-header{
+    background: var(--color-primary);
+    color: #FFFFFF;
+    border-radius: 10px 10px 0 0;
+    font-weight: 600;
+    padding: 16px 24px;
+}
+
+.card-formal .card-body{
+    padding: 28px 24px;
+}
+
+/* Tarjeta ancha para formularios dentro del panel docente (alta/edición) */
+.card-formal-wide{
+    max-width: 720px;
+}
+
+/* ===== Mensajes ===== */
+.msg-error{
+    background: var(--color-danger-bg);
+    color: var(--color-danger);
+    border: 1px solid #EBC7C7;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.msg-ok{
+    background: var(--color-success-bg);
+    color: var(--color-success);
+    border: 1px solid #C3E4D0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 14px;
+}
+
+.texto-enlace{
+    text-align: center;
+    margin-top: 16px;
+    font-size: .92rem;
+}
+
+.texto-enlace a{
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+.texto-enlace a:hover{ text-decoration: underline; }
+
+.texto-info{
+    color: var(--color-text-muted);
+    font-size: .9rem;
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.temporizador{
+    text-align: center;
+    font-weight: 600;
+    color: var(--color-secondary);
+    margin-bottom: 16px;
+}
+
+/* ===== Tablas institucionales ===== */
+.tabla-formal-wrap{
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 22px;
+    box-shadow: 0 2px 10px rgba(31, 58, 95, .06);
+    margin: 0 auto 30px;
+}
+
+.tabla-formal-wrap caption{
+    caption-side: top;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    padding-bottom: 14px;
+    text-align: left;
+}
+
+.tabla-formal thead th{
+    background: var(--color-primary);
+    color: #FFFFFF;
+    font-weight: 600;
+    border-color: var(--color-primary);
+}
+
+.tabla-formal tbody tr:hover{
+    background: var(--color-primary-light);
+}
+
+.select-calificacion{
+    width: 85px;
+}
+
+.btn-tipo-toggle{
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+.btn-tipo-toggle:hover{
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+}
+.btn-tipo-toggle.active{
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+}
+
+/* ===== Consulta general de calificaciones (vista del docente) ===== */
+.container-consulta{
+    max-width: 960px;
+}
+
+.tabla-formal-wrap-consulta{
+    max-width: none;
+}
+
+.badge-nl{
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: .8rem;
+}
+
+.badge-materias{
+    background: var(--color-secondary);
+    color: #fff;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: .78rem;
+}
+
+.badge-prom{
+    display: inline-block;
+    min-width: 40px;
+    text-align: center;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: .82rem;
+}
+.badge-prom-alto{ background: var(--color-success-bg); color: var(--color-success); }
+.badge-prom-medio{ background: var(--color-primary-light); color: var(--color-primary); }
+.badge-prom-bajo{ background: #FFF3D6; color: #8A6100; }
+.badge-prom-reprobado{ background: var(--color-danger-bg); color: var(--color-danger); }
+.badge-prom-sindatos{ background: #EEF0F2; color: var(--color-text-muted); }
+
+.accordion .accordion-button{
+    font-weight: 500;
+    color: var(--color-text);
+}
+.accordion .accordion-button:not(.collapsed){
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    box-shadow: none;
+}
+.accordion .accordion-button:focus{
+    box-shadow: none;
+    border-color: var(--color-border);
+}
+.accordion-item.item-alumno{
+    border-color: var(--color-border);
+}
+
+.table-consulta thead th{
+    background: var(--color-bg);
+    color: var(--color-text-muted);
+    font-weight: 600;
+    font-size: .85rem;
+    border-bottom: 2px solid var(--color-border);
+}
+
+.link-editar{
+    color: var(--color-secondary);
+    font-weight: 600;
+    font-size: .85rem;
+    text-decoration: none;
+}
+.link-editar:hover{
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+}
